@@ -39,7 +39,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-18T17:40:12Z",
-            "open_issues": 28,
+            "open_issues": 29,
             "owner": "pyspeckit",
             "repo": "pyspeckit",
             "stars": 115,
@@ -298,8 +298,8 @@
             "id": 263542899,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T19:55:11Z",
-            "open_issues": 15,
+            "last_commit": "2026-11-28T13:06:29Z",
+            "open_issues": 14,
             "owner": "spectrochempy",
             "repo": "spectrochempy",
             "stars": 191,
@@ -677,7 +677,7 @@
             "open_issues": 30,
             "owner": "wojdyr",
             "repo": "fityk",
-            "stars": 310,
+            "stars": 311,
             "topics": [
               "c-plus-plus",
               "chromatography",
@@ -794,7 +794,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T20:20:29.995Z",
+    "last_updated": "2026-11-28T19:09:30.367Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌈 A collaborative list of awesome tools for spectroscopy. Also, check:",
