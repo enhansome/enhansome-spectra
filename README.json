@@ -489,7 +489,7 @@
             "language": "Python",
             "license": "LGPL-3.0",
             "last_commit": "2026-11-20T15:36:04Z",
-            "open_issues": 76,
+            "open_issues": 79,
             "owner": "radis",
             "repo": "radis",
             "stars": 290,
@@ -701,7 +701,7 @@
             "language": "Python",
             "license": "GPL-3.0",
             "last_commit": "2026-11-27T17:56:38Z",
-            "open_issues": 13,
+            "open_issues": 6,
             "owner": "SebRoLENS",
             "repo": "curvemole",
             "stars": 2,
@@ -794,7 +794,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:09:30.367Z",
+    "last_updated": "2026-11-29T19:34:35.591Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌈 A collaborative list of awesome tools for spectroscopy. Also, check:",
