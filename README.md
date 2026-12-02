@@ -28,16 +28,16 @@ Other ways to find spectroscopy software:
 
 *Generate or analyse astrophysics / astronomy spectra*
 
-* [specutil](https://github.com/astropy/specutils) ⭐ 211 | 🐛 213 | 🌐 Python | 📅 2026-11-30
-  [![GitHub stars](https://img.shields.io/github/stars/astropy/specutils.svg?style=social\&label=)](https://github.com/astropy/specutils/stargazers/) ⭐ 211 | 🐛 213 | 🌐 Python | 📅 2026-11-30 :
+* [specutil](https://github.com/astropy/specutils) ⭐ 211 | 🐛 214 | 🌐 Python | 📅 2026-12-01
+  [![GitHub stars](https://img.shields.io/github/stars/astropy/specutils.svg?style=social\&label=)](https://github.com/astropy/specutils/stargazers/) ⭐ 211 | 🐛 214 | 🌐 Python | 📅 2026-12-01 :
   : a Python package for spectral analysis in astronomy
 
 * [pyspeckit](https://github.com/pyspeckit/pyspeckit) ⭐ 115 | 🐛 29 | 🌐 Python | 📅 2026-08-18
   [![GitHub stars](https://img.shields.io/github/stars/pyspeckit/pyspeckit.svg?style=social\&label=)](https://github.com/pyspeckit/pyspeckit/stargazers/) ⭐ 115 | 🐛 29 | 🌐 Python | 📅 2026-08-18
   : a python spectroscopic toolkit for a wide variety of astronomical instruments.
 
-* [ChiantiPy](https://github.com/chianti-atomic/ChiantiPy) ⭐ 76 | 🐛 25 | 🌐 Python | 📅 2026-11-30
-  [![GitHub stars](https://img.shields.io/github/stars/chianti-atomic/ChiantiPy.svg?style=social\&label=)](https://github.com/chianti-atomic/ChiantiPy/stargazers/) ⭐ 76 | 🐛 25 | 🌐 Python | 📅 2026-11-30
+* [ChiantiPy](https://github.com/chianti-atomic/ChiantiPy) ⭐ 76 | 🐛 25 | 🌐 Python | 📅 2026-12-01
+  [![GitHub stars](https://img.shields.io/github/stars/chianti-atomic/ChiantiPy.svg?style=social\&label=)](https://github.com/chianti-atomic/ChiantiPy/stargazers/) ⭐ 76 | 🐛 25 | 🌐 Python | 📅 2026-12-01
   : python package to calculate the radiative properties of astrophysical
   plasmas based on the CHIANTI atomic database
 
@@ -47,11 +47,11 @@ Other ways to find spectroscopy software:
 
 * [SpectroscoPyx](https://github.com/PlasmaPy/SpectroscoPyx) ⚠️ Archived
   [![GitHub stars](https://img.shields.io/github/stars/PlasmaPy/SpectroscoPyx.svg?style=social\&label=)](https://github.com/PlasmaPy/SpectroscoPyx/stargazers/) ⚠️ Archived
-  : spectroscopy package of the [PlasmaPy](https://github.com/PlasmaPy/PlasmaPy) ⭐ 726 | 🐛 346 | 🌐 Python | 📅 2026-11-30 project
+  : spectroscopy package of the [PlasmaPy](https://github.com/PlasmaPy/PlasmaPy) ⭐ 726 | 🐛 346 | 🌐 Python | 📅 2026-12-01 project
 
-* [radiospectra](https://github.com/sunpy/radiospectra) ⭐ 21 | 🐛 54 | 🌐 Python | 📅 2026-11-25
-  [![GitHub stars](https://img.shields.io/github/stars/sunpy/radiospectra.svg?style=social\&label=)](https://github.com/sunpy/radiospectra/stargazers/) ⭐ 21 | 🐛 54 | 🌐 Python | 📅 2026-11-25
-  : radio spectra on solar physics from the [sunpy](https://github.com/sunpy/sunpy) ⭐ 1,054 | 🐛 326 | 🌐 Python | 📅 2026-11-26 package
+* [radiospectra](https://github.com/sunpy/radiospectra) ⭐ 21 | 🐛 54 | 🌐 Python | 📅 2026-12-01
+  [![GitHub stars](https://img.shields.io/github/stars/sunpy/radiospectra.svg?style=social\&label=)](https://github.com/sunpy/radiospectra/stargazers/) ⭐ 21 | 🐛 54 | 🌐 Python | 📅 2026-12-01
+  : radio spectra on solar physics from the [sunpy](https://github.com/sunpy/sunpy) ⭐ 1,054 | 🐛 329 | 🌐 Python | 📅 2026-12-01 package
 
 * [pyhdust](https://pyhdust.readthedocs.io/en/latest/spectools.html#module-pyhdust.spectools)
   [![GitHub stars](https://img.shields.io/github/stars/danmoser/pyhdust.svg?style=social\&label=)](https://github.com/danmoser/pyhdust/stargazers/) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2026-03-02
@@ -97,12 +97,12 @@ Other ways to find spectroscopy software:
 
 *General spectral processing or analysis packages*
 
-* [rampy](https://github.com/charlesll/rampy) ⭐ 263 | 🐛 3 | 🌐 Python | 📅 2026-03-30
-  [![GitHub stars](https://img.shields.io/github/stars/charlesll/rampy.svg?style=social\&label=)](https://github.com/charlesll/rampy/stargazers/) ⭐ 263 | 🐛 3 | 🌐 Python | 📅 2026-03-30
+* [rampy](https://github.com/charlesll/rampy) ⭐ 264 | 🐛 3 | 🌐 Python | 📅 2026-03-30
+  [![GitHub stars](https://img.shields.io/github/stars/charlesll/rampy.svg?style=social\&label=)](https://github.com/charlesll/rampy/stargazers/) ⭐ 264 | 🐛 3 | 🌐 Python | 📅 2026-03-30
   : a Python package for spectral data processing (IR, Raman, XAS...)
 
 * [SpectroChemPy](https://www.spectrochempy.fr/)
-  [![GitHub stars](https://img.shields.io/github/stars/spectrochempy/spectrochempy.svg?style=social\&label=)](https://github.com/spectrochempy/spectrochempy/stargazers) ⭐ 192 | 🐛 16 | 🌐 Python | 📅 2026-11-30
+  [![GitHub stars](https://img.shields.io/github/stars/spectrochempy/spectrochempy.svg?style=social\&label=)](https://github.com/spectrochempy/spectrochempy/stargazers) ⭐ 193 | 🐛 17 | 🌐 Python | 📅 2026-12-02
   : Processing, analysing and modelling spectroscopic data (IR, NMR, UV-vis, ...).
 
 * [scikit-spectra](https://github.com/hugadams/scikit-spectra) ⭐ 95 | 🐛 79 | 🌐 Python | 📅 2023-02-03
@@ -199,7 +199,7 @@ Other ways to find spectroscopy software:
   [![GitHub stars](https://img.shields.io/github/stars/wojdyr/fityk.svg?style=social\&label=)](https://github.com/wojdyr/fityk/stargazers/) ⭐ 311 | 🐛 30 | 🌐 C++ | 📅 2026-03-02
   : curve fitting (peak fitting) software
 
-* [CurveMole](https://github.com/SebRoLENS/curvemole) ⭐ 2 | 🐛 7 | 🌐 Python | 📅 2026-11-30
+* [CurveMole](https://github.com/SebRoLENS/curvemole) ⭐ 2 | 🐛 7 | 🌐 Python | 📅 2026-12-01
   : desktop curve and peak fitting with custom models, parameter links, global fitting, and Python/CLI/YAML interfaces (Windows, Linux, macOS).
 
 ## Databases
@@ -226,4 +226,4 @@ Other ways to find spectroscopy software:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
